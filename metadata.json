@@ -1,0 +1,6 @@
+{
+  "name": "TechnoLab Tunisie – Technologie et Laboratoire",
+  "description": "TechnoLab équipe les laboratoires de biologie clinique, pharmaceutiques, agroalimentaires et de métrologie en Tunisie depuis plus de 25 ans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
